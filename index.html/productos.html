@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melissea | Productos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { 
+      --miel: #E3B23C; 
+      --marron: #5A3E2B; 
+      --blanco: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body { 
+      font-family: 'Montserrat', sans-serif; 
+      min-height: 100vh;
+      background: linear-gradient(rgba(44, 34, 13, 0.6), rgba(44, 34, 13, 0.6)), 
+                  url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=1920');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: var(--blanco);
+    }
+
+    header { 
+      padding: 25px; 
+      text-align: center; 
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(5px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a { 
+      margin: 0 20px; 
+      text-decoration: none; 
+      color: white; 
+      text-transform: uppercase; 
+      font-size: 0.85rem; 
+      letter-spacing: 2px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover { color: var(--miel); }
+
+    .titulo-seccion {
+      text-align: center; 
+      margin: 60px 0 10px; 
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      color: var(--miel);
+      text-shadow: 2px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .subtitulo {
+      text-align: center;
+      font-weight: 300;
+      margin-bottom: 50px;
+      letter-spacing: 1px;
+    }
+
+    .grid { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+      gap: 40px; 
+      padding: 0 10% 80px; 
+    }
+    
+    .card { 
+      /* Fondo transparente con efecto blur para que se vea la naturaleza */
+      background: rgba(255, 255, 255, 0.1); 
+      backdrop-filter: blur(10px);
+      padding: 20px; 
+      text-align: center; 
+      border-radius: 20px; 
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.4s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.15);
+      border-color: var(--miel);
+    }
+    
+    .card img { 
+      width: 100%; 
+      height: 280px; 
+      object-fit: contain; /* Cambiado a contain para que el producto no se corte */
+      border-radius: 12px; 
+      margin-bottom: 15px;
+      /* Eliminamos cualquier fondo blanco que pueda tener el contenedor de la imagen */
+      background: transparent; 
+    }
+    
+    .nombre-producto {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: var(--blanco);
+      letter-spacing: 0.5px;
+    }
+
+    .precio { 
+      color: var(--miel); 
+      font-weight: 800; 
+      font-size: 1.6rem; 
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(10px);
+      color: white;
+      text-align: center;
+      padding: 40px;
+      margin-top: auto;
+    }
+
+    @media (max-width: 768px) {
+      .titulo-seccion { font-size: 2.2rem; }
+      .grid { padding: 0 5% 50px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="acerca.html">Acerca</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <h1 class="titulo-seccion">Nuestra Cosecha</h1>
+  <p class="subtitulo">Esencia pura de la colmena en cada producto</p>
+
+  <div class="grid">
+    <div class="card">
+      <img src="25f6e837-8b07-420b-98cd-7fb164db7de9.jfif" alt="Miel de Abeja">
+      <p class="nombre-producto">Miel de Abeja Pura 900ml</p>
+      <p class="precio">$15</p>
+    </div>
+
+    <div class="card">
+      <img src="1164956e-447d-4070-9c4e-789e8854ef89.jfif" alt="Propóleo">
+      <p class="nombre-producto">Extracto de Propóleo</p>
+      <p class="precio">$6</p>
+    </div>
+
+   
+    <div class="card">
+      <img src="652d2200-8feb-4f7f-b536-15d88681272d.jfif" alt="Miel con Jengibre">
+      <p class="nombre-producto">Miel con Jengibre y Propóleo</p>
+      <p class="precio">$8</p>
+    </div>
+
+    <div class="card">
+      <img src="1c501069-7119-471a-8c3c-7a69b25378b7.jfif" alt="Shampoo">
+      <p class="nombre-producto">Shampoo de Miel y Manzanilla</p>
+      <p class="precio">$10</p>
+    </div>
+
+    <div class="card">
+      <img src="371b26f7-a51f-413e-a466-6f7536fd4cf9.jfif" alt="Miel Kids">
+      <p class="nombre-producto">Miel de Abeja Línea Infantil</p>
+      <p class="precio">$7</p>
+    </div>
+
+    <div class="card">
+      <img src="3de04d39-cd96-463a-90eb-110265854f18.jfif" alt="Miel 500ml">
+      <p class="nombre-producto">Miel de Abeja Pura 500ml</p>
+      <p class="precio">$9</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Melissea – Mundo de las Abejas</p>
+  </footer>
+
+</body>
+</html>

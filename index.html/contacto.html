@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melissea | Contacto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { 
+      --miel: #E3B23C; 
+      --marron: #5A3E2B; 
+      --blanco: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body { 
+      font-family: 'Montserrat', sans-serif; 
+      margin: 0; 
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      /* FONDO DE NATURALEZA */
+      background: linear-gradient(rgba(44, 34, 13, 0.6), rgba(44, 34, 13, 0.6)), 
+                  url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=1920');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: var(--blanco);
+    }
+
+    header { 
+      padding: 30px; 
+      text-align: center; 
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(5px);
+    }
+
+    nav a { 
+      margin: 0 20px; 
+      text-decoration: none; 
+      color: white; 
+      text-transform: uppercase; 
+      font-size: 0.85rem; 
+      letter-spacing: 2px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover { color: var(--miel); }
+
+    section { 
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 50px;
+      border-radius: 20px;
+      max-width: 550px;
+      width: 100%;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: var(--miel);
+    }
+
+    p.subtitle {
+      font-weight: 300;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    input, textarea { 
+      width: 100%; 
+      padding: 15px; 
+      margin-bottom: 20px; 
+      border: 1px solid rgba(255,255,255,0.3); 
+      border-radius: 8px; 
+      background: rgba(255,255,255,0.05);
+      color: white;
+      font-family: 'Montserrat', sans-serif;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      background: rgba(255,255,255,0.15);
+      border-color: var(--miel);
+    }
+
+    ::placeholder { color: rgba(255,255,255,0.7); }
+
+    button { 
+      background: var(--miel); 
+      border: none; 
+      padding: 18px; 
+      color: var(--marron); 
+      font-weight: 700; 
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer; 
+      width: 100%; 
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #f1c40f;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .info-footer {
+      margin-top: 40px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      justify-content: space-around;
+      font-size: 0.9rem;
+    }
+
+    .info-item { display: flex; align-items: center; gap: 10px; }
+    
+    @media (max-width: 480px) {
+      .contact-card { padding: 30px 20px; }
+      nav a { margin: 0 10px; font-size: 0.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="acerca.html">Acerca</a>
+      <a href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <section>
+    <div class="contact-card">
+      <h1>Escríbenos</h1>
+      <p class="subtitle">¿Tienes alguna duda sobre nuestra miel? Estamos aquí para ayudarte.</p>
+      
+      <form action="#">
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+      </form>
+
+      <div class="info-footer">
+        <div class="info-item">
+          <span>📍</span> Quito, Ecuador
+        </div>
+        <div class="info-item">
+          <span>📞</span> 098 509 0463
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
